@@ -24,7 +24,7 @@ import (
 )
 
 const (
-	version  = "2.3.0"
+	version  = "2.3.1"
 	glmModel = "glm-4.5-flash"
 	zaiBase  = "https://api.z.ai/api/anthropic"
 	keyPage  = "https://z.ai/manage-apikey/apikey-list"
