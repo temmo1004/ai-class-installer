@@ -31,3 +31,13 @@
 - `~/.claude.json` 設 `hasCompletedOnboarding`、信任 `ai-class`，跳過主題／登入／信任畫面。
 - `ai-class/CLAUDE.md`：用繁中回答。
 - 再點一次安裝程式＝換金鑰（直接 Enter 不換）。
+
+## v2.4：Claude 帳號版（不用金鑰、不接 Z.AI）
+- 2026-11-29 種子計畫 C1 起用。學員用自己的 Claude 訂閱（Pro 以上）登入，不填 Z.AI 金鑰。
+- 觸發：`--account`，或安裝程式檔名含 `claude-pro`／`account`。
+- 下載：
+  - Windows：https://innora-asia.com/dl/AIClass-Claude-Pro-Windows-x64.exe（ARM：`AIClass-Claude-Pro-Windows-ARM64.exe`）
+  - Mac：終端機貼 `curl -fsSL https://innora-asia.com/dl/claude-pro.sh | bash`
+- 流程：裝 Claude Code（官方 manifest＋SHA-256）→ Windows 補 Git Bash → 清掉舊的 Z.AI env、權限設定、信任 ai-class → `claude auth login --claudeai`（瀏覽器授權）→ 測試回一句話 → 桌面「開始上課（Claude Code）」。
+- 檔案放在東京主機 caddy 的 `/data/dl`（`docker cp` 進 `edge-caddy-1`），不是 `/opt/innora/dl`。
+- Mac 簽章版 `.app` 還沒做（Developer ID 憑證不在 aesdemac）。

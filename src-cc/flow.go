@@ -85,6 +85,9 @@ func chooseTool(ccOK, ocOK bool) string {
 }
 
 func run() error {
+	if accountMode() {
+		return runAccount()
+	}
 	ccOK, ocOK := works(ccExe()), works(ocExe())
 	fmt.Println("  【1/4】選工具")
 	tool := chooseTool(ccOK, ocOK)

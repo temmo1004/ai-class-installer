@@ -24,7 +24,7 @@ import (
 )
 
 const (
-	version  = "2.3.1"
+	version  = "2.4.0"
 	glmModel = "glm-4.5-flash"
 	zaiBase  = "https://api.z.ai/api/anthropic"
 	keyPage  = "https://z.ai/manage-apikey/apikey-list"
@@ -38,6 +38,7 @@ var (
 	flagNoWait  = flag.Bool("no-wait", false, "出錯時不等 Enter（測試用）")
 	flagHome    = flag.String("home", "", "改用別的使用者資料夾（測試用）")
 	flagTool    = flag.String("tool", "", "直接選工具：claude 或 opencode（不跳選擇視窗）")
+	flagAccount = flag.Bool("account", false, "Claude Code 用 Claude 帳號登入（不用金鑰、不接 Z.AI）")
 )
 
 var stdin = bufio.NewReader(os.Stdin)
